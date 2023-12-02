@@ -2,6 +2,8 @@ import urllib.request
 import json
 import time
 
+import utils.transport
+import utils.session
 def fetch_and_save_data():
     url = "https://valencia.opendatasoft.com/api/explore/v2.1/catalog/datasets/valenbisi-disponibilitat-valenbisi-dsiponibilidad/records?limit=100"
 
